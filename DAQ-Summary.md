@@ -4,7 +4,7 @@
     - [2. create node-red](#2-create-node-red)
     - [3. publish mqtt data from kidbright](#3-publish-mqtt-data-from-kidbright)
   - [Add secondary data to database](#add-secondary-data-to-database)
-    - [1. create database](#1-create-database-same-as-primary-source)
+    - [1. create database](#1-create-database-1)
     - [2. create node-red](#2-create-node-red-1)
     - [3. start node-red looping](#3-start-node-red-looping)
   - [Add web scraping to database](#add-web-scraping-to-database)
