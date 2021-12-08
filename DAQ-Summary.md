@@ -1,4 +1,4 @@
-- [(slide7) Data Collection](#slide7-data-collection)
+- [(week7) Data Collection](#week7-data-collection)
   - [Add primary data to database](#add-primary-data-to-database)
     - [1. create database](#1-create-database)
     - [2. create node-red](#2-create-node-red)
@@ -15,28 +15,28 @@
     - [Web Scraper using Node-RED](#web-scraper-using-node-red)
   - [OpenRefine](#openrefine)
     - [OpenRefine Usage](#openrefine-usage)
-- [(slide8) Data Integration](#slide8-data-integration)
+- [(week8) Data Integration](#week8-data-integration)
     - [3 Data Integration Types](#3-data-integration-types)
   - [Data Integration Architectures](#data-integration-architectures)
   - [Query Processing](#query-processing)
     - [Query Reformulation](#query-reformulation)
     - [Query Optimization](#query-optimization)
     - [Query Execution](#query-execution)
-- [(slide9-11) Data Report](#slide9-11-data-report)
+- [(week9-11) Data Report](#week9-11-data-report)
   - [API](#api)
     - [API Lifecycle](#api-lifecycle)
     - [REST](#rest)
     - [REST Architecture](#rest-architecture)
-  - [(slide9) OpenAPI](#slide9-openapi)
-  - [(slide10) GraphQL and Links](#slide10-graphql-and-links)
+  - [(week9) OpenAPI](#week9-openapi)
+  - [(week10) GraphQL and Links](#week10-graphql-and-links)
     - [Links](#links)
-  - [(slide11) Data Visualization](#slide11-data-visualization)
+  - [(week11) Data Visualization](#week11-data-visualization)
     - [Good data visualization](#good-data-visualization)
     - [2 Generation Types](#2-generation-types)
 
 ![img](https://i.ibb.co/NrXdkBt/Screen-Shot-2564-12-08-at-12-57-50.png)
 
-# (slide7) Data Collection
+# (week7) Data Collection
 
 ## Add primary data to database
 
@@ -254,7 +254,7 @@ connect.commit()
   - `Export` data to a csv file
   - `Import` data into a database (normalize as needed)
 
-# (slide8) Data Integration
+# (week8) Data Integration
 
 - Exchanging Data
 - Copying Data
@@ -365,7 +365,7 @@ INSERT INTO warehouse.weather (ts, lat, lon, sensor, source, value, user)
 SELECT ts, lat, lon, sensor, source, value, user FROM my_data;
 ```
 
-# (slide9-11) Data Report
+# (week9-11) Data Report
 
 Web Application
 
@@ -429,7 +429,7 @@ Note.
 - Verbs (aka `requests`) -> HTTP Methods
 - Data `representation` -> JSON, XML, etc.
 
-## (slide9) OpenAPI
+## (week9) OpenAPI
 
 - Formerly known as `Swagger Specification`
 - Language-agnostic, document-driven development
@@ -513,7 +513,7 @@ ex. rain-api [github here!](https://github.com/KU-SKE17/rain-api)
                type: string
      ```
 
-## (slide10) GraphQL and Links
+## (week10) GraphQL and Links
 
 - `Graph` `Q`uery `L`anguage, developed by Facebook
 - Data are modeled as a graph
@@ -591,7 +591,7 @@ ex. rain-graphql [github here!](https://github.com/KU-SKE17/rain-graphql)
    }
    ```
 
-## (slide11) Data Visualization
+## (week11) Data Visualization
 
 - It is difficult for human brains to interpret large numbers
 - Visualization helps communicate quantitive contents more effectively by means of abstraction and visual representation
